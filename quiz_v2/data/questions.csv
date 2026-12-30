@@ -1,0 +1,49 @@
+id,category,difficulty,question,option_a,option_b,option_c,option_d,answer,explanation
+1,Python,Easy,Which keyword defines a function in Python?,func,def,function,define,B,The def keyword starts a function definition.
+2,Python,Easy,Which symbol starts a comment in Python?,//,/*,#,--,C,A hash symbol makes the rest of the line a comment.
+3,Python,Easy,What is the output of len('AI')?,1,2,3,Error,B,The string AI has two characters.
+4,Python,Easy,Which function prints text on the screen?,show(),echo(),print(),write(),C,print() displays output in the console.
+5,Python,Medium,Which data type is immutable?,list,dict,set,tuple,D,Tuples cannot be changed after creation.
+6,Python,Medium,What does range(3) produce?,1 2 3,0 1 2,0 1 2 3,1 2,B,range starts from 0 and stops before 3.
+7,Python,Medium,Which library is used for data analysis?,pandas,flask,pygame,tkinter,A,pandas provides DataFrames for data analysis.
+8,Python,Medium,What does list.append(x) do?,Removes x,Adds x at the end,Sorts the list,Copies the list,B,append adds one item at the end of the list.
+9,Python,Hard,What is a decorator in Python?,A loop,A function that modifies another function,A variable type,A module,B,Decorators wrap a function to extend its behavior.
+10,Python,Hard,What does self represent in a class?,The class itself,The current object,A global variable,A module,B,self refers to the instance calling the method.
+11,Python,Hard,Average time complexity of a dictionary lookup?,O(n),O(log n),O(1),O(n^2),C,Dictionaries use hashing for constant time lookup.
+12,Python,Hard,What does the yield keyword create?,A class,A generator,A loop,A thread,B,yield turns a function into a generator.
+13,Science,Easy,Which planet is known as the Red Planet?,Earth,Mars,Venus,Jupiter,B,Iron oxide on its surface makes Mars look red.
+14,Science,Easy,What is the chemical formula of water?,CO2,H2O,O2,NaCl,B,Water has two hydrogen atoms and one oxygen atom.
+15,Science,Easy,Which gas do plants absorb for photosynthesis?,Oxygen,Nitrogen,Carbon dioxide,Hydrogen,C,Plants use carbon dioxide and sunlight to make food.
+16,Science,Easy,How many planets are in our solar system?,7,8,9,10,B,There are eight planets since Pluto was reclassified.
+17,Science,Medium,What is the approximate speed of light?,3x10^8 m/s,3x10^6 m/s,3x10^5 m/s,3x10^10 m/s,A,Light travels about 300000 km every second.
+18,Science,Medium,Which organ pumps blood in the human body?,Liver,Heart,Lungs,Kidney,B,The heart pumps blood through the body.
+19,Science,Medium,What is the atomic number of Carbon?,4,6,8,12,B,Carbon has six protons.
+20,Science,Medium,Which vitamin do we get from sunlight?,Vitamin A,Vitamin C,Vitamin D,Vitamin K,C,Skin makes vitamin D when exposed to sunlight.
+21,Science,Hard,Which particle has a negative charge?,Proton,Neutron,Electron,Photon,C,Electrons carry negative charge.
+22,Science,Hard,What is the SI unit of electrical resistance?,Volt,Ampere,Ohm,Watt,C,Resistance is measured in ohms.
+23,Science,Hard,Which part of the cell is called the powerhouse?,Nucleus,Ribosome,Mitochondria,Golgi body,C,Mitochondria produce most of the cell energy.
+24,Science,Hard,What is the pH of pure water?,0,7,10,14,B,Pure water is neutral with a pH of 7.
+25,General Knowledge,Easy,What is the capital of Pakistan?,Karachi,Lahore,Islamabad,Peshawar,C,Islamabad is the capital city of Pakistan.
+26,General Knowledge,Easy,How many days are there in a week?,5,6,7,8,C,A week has seven days.
+27,General Knowledge,Easy,Which is the largest ocean?,Atlantic,Indian,Arctic,Pacific,D,The Pacific covers about one third of the Earth.
+28,General Knowledge,Easy,Which color is mostly used in the Pakistani flag?,Red,Green,Blue,Yellow,B,The flag is dark green with a white stripe.
+29,General Knowledge,Medium,Who is the national poet of Pakistan?,Allama Iqbal,Faiz Ahmed Faiz,Ghalib,Mir Taqi Mir,A,Allama Iqbal is known as the poet of the East.
+30,General Knowledge,Medium,Which is the longest river in Pakistan?,Jhelum,Indus,Ravi,Chenab,B,The Indus flows across the whole country.
+31,General Knowledge,Medium,Which is the highest mountain in the world?,K2,Mount Everest,Nanga Parbat,Kangchenjunga,B,Mount Everest is about 8849 meters high.
+32,General Knowledge,Medium,Which city is called the City of Lights in Pakistan?,Lahore,Karachi,Multan,Quetta,B,Karachi is nicknamed the City of Lights.
+33,General Knowledge,Hard,In which year was the Lahore Resolution passed?,1930,1940,1947,1935,B,It was passed on 23 March 1940.
+34,General Knowledge,Hard,Which country gifted the Statue of Liberty to the USA?,UK,Germany,France,Spain,C,France gave it in 1886.
+35,General Knowledge,Hard,Which element has the chemical symbol Au?,Silver,Gold,Argon,Aluminium,B,Au comes from the Latin word aurum.
+36,General Knowledge,Hard,Which is the smallest country in the world?,Monaco,Vatican City,Malta,Nauru,B,Vatican City is the smallest country by area.
+37,AI & Computer,Easy,What does AI stand for?,Artificial Intelligence,Automatic Internet,Advanced Input,Applied Interface,A,AI means machines that mimic human intelligence.
+38,AI & Computer,Easy,What does CPU stand for?,Central Processing Unit,Computer Personal Unit,Central Program Utility,Control Process Unit,A,The CPU is the brain of the computer.
+39,AI & Computer,Easy,Which of these is an input device?,Monitor,Keyboard,Printer,Speaker,B,A keyboard sends data into the computer.
+40,AI & Computer,Easy,Which of these is an operating system?,Windows,Chrome,Python,Excel,A,Windows manages the hardware and software.
+41,AI & Computer,Medium,Which type of learning uses labeled data?,Supervised learning,Unsupervised learning,Reinforcement learning,None of these,A,Supervised learning trains on inputs with known answers.
+42,AI & Computer,Medium,Which is a popular deep learning library?,TensorFlow,Excel,Photoshop,Chrome,A,TensorFlow is used to build neural networks.
+43,AI & Computer,Medium,What does EDA stand for?,Exploratory Data Analysis,Easy Data Access,Estimated Data Average,External Data Array,A,EDA means exploring data with statistics and charts.
+44,AI & Computer,Medium,What does CSV stand for?,Comma Separated Values,Computer Stored Variables,Coded System Values,Central Sheet View,A,CSV files store table data separated by commas.
+45,AI & Computer,Hard,Which algorithm is commonly used for classification?,Linear Regression,Decision Tree,K-Means,PCA,B,Decision trees split data to predict classes.
+46,AI & Computer,Hard,What does overfitting mean?,Good on training data but poor on new data,Model is too simple,Model has no data,Model trains too fast,A,The model memorizes training data instead of learning patterns.
+47,AI & Computer,Hard,Which Seaborn function draws a correlation heatmap?,sns.heatmap,sns.pie,sns.line3d,sns.bar3d,A,sns.heatmap visualizes a matrix such as correlations.
+48,AI & Computer,Hard,What is an artificial neural network inspired by?,The human brain,The solar system,Computer fans,Radio waves,A,Artificial neurons mimic connections in the brain.
